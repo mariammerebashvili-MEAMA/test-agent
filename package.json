@@ -1,0 +1,25 @@
+{
+  "name": "reason-act-agent-simple",
+  "version": "1.0.0",
+  "description": "A Simple Reason + Act Agent (No OpenAI required)",
+  "main": "agent-simple.js",
+  "scripts": {
+    "start": "node agent-simple.js",
+    "dev": "node agent-simple.js",
+    "test": "node agent-simple.js \"What is 15 + 27?\"",
+    "time": "node agent-simple.js \"What time is it?\"",
+    "system": "node agent-simple.js \"System information\""
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "reasoning",
+    "automation",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
